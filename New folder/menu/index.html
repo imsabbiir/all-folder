@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <h1 class="logo">Logo</h1>
+            <nav>
+                <div class="icon">
+                    <i class="fa-solid fa-bars" id="icon"></i>
+                </div>
+                <menu id="menu">
+                    <ul>
+                        <li><a href="#home" class="active">home</a></li>
+                        <li><a href="#about">about</a></li>
+                        <li><a href="#portfolio">portfolio</a></li>
+                        <li><a href="#team">team</a></li>
+                        <li><a href="#testimonial">testimonial</a></li>
+                        <li><a href="#contact">contact</a></li>
+                    </ul>
+                </menu>
+            </nav>
+        </div>
+    </header>
+    <div class="main">
+        <section id="home">
+            <h1>Home</h1>
+        </section>
+        <section id="about">
+            <h1>About</h1>
+        </section>
+        <section id="portfolio">
+            <div class="portfolio-container">
+                <div class="filter-btn">
+                    <button data-filter="all" class="filter-btn-active">All</button>
+                    <button data-filter="people">People</button>
+                    <button data-filter="architecture">Architecture</button>
+                    <button data-filter="light">Neon</button>
+                </div>
+                <div class="image-gellary">
+                        <img src="images/img-1.jpg" alt="" class="wide" data-item="people">
+                        <img src="images/img-2.jpg" alt="" class="tall" data-item="people">
+                        <img src="images/img-3.jpg" alt="" class="tall" data-item="architecture">
+                        <img src="images/img-4.jpg" alt="" class="big" data-item="people">
+                        <img src="images/img-5.jpg" alt="" class="wide" data-item="architecture">
+                        <img src="images/img-6.jpg" alt="" class="wide" data-item="architecture">
+                        <img src="images/img-7.jpg" alt="" class="tall" data-item="architecture">
+                        <img src="images/img-8.jpg" alt="" class="tall" data-item="architecture">
+                        <img src="images/img-9.jpg" alt="" class="big" data-item="architecture">
+                        <img src="images/img-10.jpg" alt="" class="wide" data-item="architecture">
+                        <img src="images/1.jpg" alt="" class="wide" data-item="people">
+                        <img src="images/2.jpg" alt="" class="tall" data-item="people">
+                        <img src="images/3.jpg" alt="" class="tall" data-item="people">
+                        <img src="images/4.jpg" alt="" class="big" data-item="light">
+                        <img src="images/5.jpg" alt="" class="wide" data-item="light">
+                        <img src="images/6.jpg" alt="" class="wide" data-item="light">
+                        <img src="images/7.jpg" alt="" class="big" data-item="light">
+                        <img src="images/8.jpg" alt="" class="wide" data-item="light">
+                     
+                    
+                </div>
+            </div>
+        </section>
+        <section id="team">
+            <h1>Team</h1>
+        </section>
+        <section id="testimonial">
+            <h1>Testimonial</h1>
+        </section>
+        <section id="contact">
+            <h1>Contact</h1>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

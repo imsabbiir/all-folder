@@ -1,0 +1,116 @@
+@import "__color.scss";
+
+#home{
+    height: 100vh;
+    width: 100%;
+    background: $bg-main-light;
+    border-radius: 0 0 100px;
+    .details{
+        h1{
+            font-size: $h1;
+            color: $color1;
+            font-weight: 600;
+            font-family: $ffp;
+        }
+        p{
+            font-size: $p;
+            color: $color1;
+            font-family: $ffm;
+        }
+        .plus1{
+            top: 22%;
+            left: 10%;
+            font-size: $h3;
+            color: $plus1;
+            animation: spin_01 2s linear infinite;
+        }
+        .plus2{
+            top: 10%;
+            right: 10%;
+            font-size: $h3;
+            color: $plus2;
+            animation: spin_01 1s linear infinite;
+        }
+        .circle-notch{
+            bottom: 25%;
+            left: 5%;
+            font-size: $h3;
+            color: $circle;
+            animation: moveupdown2 2s linear infinite;
+        }
+        .buttons{
+            .download{
+                padding: 10px 20px;
+                background: $bg1;
+                border: none;
+                border-radius: 30px;
+                color: $color2;
+                font-size: $p;
+                font-family: $ffp;
+                font-weight: 500;
+                transition: .3s all;
+                box-shadow: $shadow;
+            }
+            .download:hover{
+                background: $bg2;
+                color: $color1;
+            }
+            .play{
+                height: 45px;
+                width: 45px;
+                margin-left: 30px;
+                background: $bg1;
+                border: none;
+                border-radius: 30px;
+                color: $color2;
+                font-size: $p;
+                font-family: $ffp;
+                font-weight: 500;
+                animation: wave 1s linear infinite;
+            }
+            .play:hover{
+                box-shadow: $shadow;
+                animation: none;
+                background: $bg2;
+                color: white;
+            }
+        }
+    }
+    .image{
+        height: 100vh;
+        .img{
+            position: relative;
+            animation: moveupdown 3s infinite;
+            img{
+                height: 500px;
+            }
+            .circle{
+                width: 400px;
+                height: 400px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -45%);
+                border: 1px solid rgba(255, 255, 255, 0.5);
+                border-radius: 50%;
+            }
+            .circle::after{
+                position: absolute;
+                content: "";
+                top: 30px;
+                left: 30px;
+                width: 60px;
+                height: 60px;
+                background: rgba(255, 255, 255, 0.3);
+                border-radius: 50%;
+                transform-origin: 172px 172px;
+                animation: spin_01 10s linear infinite;
+            }
+        }
+    }
+    .plus{
+        top: 20%;
+        left: 20%;
+    }
+    
+}

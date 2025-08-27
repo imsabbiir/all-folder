@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+    <link rel="stylesheet" href="./src/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./src/uikit.min.css">
+    <link rel="stylesheet" href="./src/main.css">
+</head>
+<body class="">
+    <!-- Header Section Start -->
+    <header id="header" class=" dark:bg-gray-800 w-full fixed top-0 left-0 z-10 py-5 md:py-0 stickyHeader">
+        <div class="custom-container">
+            <nav class="flex justify-between items-center">
+                <div class="logo">
+                    <h1 class="text-2xl font-bold text-[#008b8b]">Sabbir.</h1>
+                </div>
+                <div class="menu flex items-center gap-3">
+                    <i class="fa-solid fa-bars cursor-pointer md:hidden text-[#008b8b]" id="menuBarIcon"></i>
+                    <menu class="menu-item bg-gray-300 md:bg-transparent w-full m-0 p-0 flex justify-end text-end capitalize text-l font-medium py-14 md:py-7" id="menu">
+                        <ul class="pr-20 md:pr-0 flex flex-col md:flex-row gap-4 font-mono font-semibold text-gray-500">
+                            <li><a href="#home" class="menu-active">home</a></li>
+                            <li><a href="#about">about</a></li>
+                            <li><a href="#work">works</a></li>
+                            <li><a href="#testimonial">testimonial</a></li>
+                            <li><a href="#contact">contact</a></li>
+                        </ul>
+                    </menu>
+                    <i class="fa-solid fa-moon cursor-pointer w-8 h-8 bg-black dark:bg-white text-white dark:text-black text-center rounded-full leading-8 p-0 m-0" id="dark-light-btn"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- Home section Start -->
+    <section id="home" class="w-full h-fit pt-24 md:pt-0 md:h-screen flex items-center bg-orange-200 dark:bg-gray-700">
+        <div class="custom-container flex justify-center flex-col-reverse md:flex-row gap-10 items-center">
+            <div class="">
+                <div class="h-24">
+                    <h1 class="text-[#008b8b] dark:text-[#008b8b] text-2xl xl:text-4xl font-bold">Sabbir Ahmed</h1>
+                    <h1 class="text-[#008b8b] dark:text-[#008b8b] text-xl xl:text-3xl font-bold" id="text"></h1>
+                </div>
+                <span class="text-black dark:text-white text-md xl:text-xl pb-3 md:pb-5 leading-8">To be a Designer/Developer is so amazing career. I can help everyone build their business, it such happiness for me. <h3 class="pb-3 md:pb-5">So let me to help you!</h3></span>
+                <div class="buttons mt-2">
+                    <button class="text-black dark:text-white hover:text-[#008b8b] py-2 px-3 xl:px:7 text-sm xl:text-xl font-bold bg-[#008b8b] rounded-md cursor-pointer border-2 border-[#008b8b] hover:bg-transparent transition-all ease-in-out duration-100">Hire Me</button>
+                    <button class="text-[#008b8b] dark:text-white hover:text-black py-2 px-3 xl:px:7 text-sm xl:text-xl font-bold hover:bg-[#008b8b] rounded-md cursor-pointer border-2 border-[#008b8b] transition-all ease-in-out duration-100">Download CV</button>
+                </div>
+                <div class="icons text-[#008b8b]  text-xl xl:text-2xl flex gap-4 mt-10">
+                    <i class="fa-brands fa-instagram cursor-pointer"></i>
+                    <i class="fa-brands fa-twitter cursor-pointer"></i>
+                    <i class="fa-brands fa-behance cursor-pointer"></i>
+                    <i class="fa-brands fa-pinterest cursor-pointer"></i>
+                </div>
+            </div>
+            <img src="./images/me.png" alt="" class=" h-[250px] md:h-[300px] xl:h-[400px] border md:self-end rounded-full bg-orange-300 dark:bg-[#008b8b]">
+        </div>
+    </section>
+    <!-- About section Start -->
+    <section id="about" class="w-full h-auto pt-20  bg-orange-200  dark:bg-gray-700">
+        <div class="custom-container">
+            <div class="title relative">
+                <h1 class="font-bold text-5xl md:text-8xl mb-10 text-center font-sans text-orange-300 dark:text-gray-800 dark:opacity-50 opacity-50">About Me</h1>
+                <h1 class="font-bold text-xl md:text-3xl mb-10 absolute top-1/2 left-1/2 dark:text-gray-200 -translate-x-2/4">About Me</h1>
+            </div>
+            <div class="about-contant grid md:grid-cols-3 grid-cols-1 grid-rows-1 md:grid-rows-3 gap-10">
+                <div class="about-image rounded-full overflow-hidden bg-orange-300 dark:bg-gray-800  w-52 h-52 mx-auto">
+                    <img src="images/me.png" class="w-full h-full">
+                </div>
+                <div class="about-content md:col-span-2 grid-cols-1 flex items-center">
+                    <p class="mb-5 text-sm text-justify leading-7 tracking-wider font-semibold dark:text-white">Hi! I'm Sabbir, <span class="font-normal">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur autem quo debitis saepe eum recusandae qui! Numquam atque perspiciatis, repellat nesciunt architecto fuga illo consequuntur saepe, quidem iusto odio aut recusandae reiciendis obcaecati dolores quibusdam ipsa unde, itaque eum harum!</span></p>
+                </div>
+                <div class="education md:col-span-3 md:row-span-2 flex flex-col md:flex-row pt-5 gap-10">
+                    <div class="taps flex md:flex-col gap-2 font-mono text-sm dark:text-white">
+                        <button class="tab-btn  tab-active md:tab-active-arrow">Skills</button>
+                        <button class="tab-btn">Experience</button>
+                        <button class="tab-btn">Education</button>
+                    </div>
+                    <div class="nav w-full border-2 h-96 border-[#008b8b] rounded-xl overflow-hidden relative">
+                        <div id="navandtab" class="h-fit absolute left-0 w-full">
+                            <div id class="skills h-96 overflow-scroll scrollbar-hide">
+                                <h1 class="m-6 font-bold underline text-[#008b8b]">My Skills</h1>
+                                <div class="boxes grid md:grid-cols-2 md:gap-9 px-9">
+                                    <div class="box">
+                                        <div class="progress-bar w-full h-14">
+                                            <div class="progress-bar-floor after:w-[95%]">
+                                                <p class="pl-5 font-bold font-mono text-white ">HTML 95%</p>
+                                            </div>
+                                        </div>
+                                        <div class="progress-bar w-full h-14">
+                                            <div class="progress-bar-floor after:w-[85%]">
+                                                <p class="pl-5 font-bold font-mono text-white ">CSS 85%</p>
+                                            </div>
+                                        </div>
+                                        <div class="progress-bar w-full h-14">
+                                            <div class="progress-bar-floor after:w-[55%]">
+                                                <p class="pl-5 font-bold font-mono text-white ">JS 55%</p>
+                                            </div>
+                                        </div>
+                                        <div class="progress-bar w-full h-14">
+                                            <div class="progress-bar-floor after:w-[75%]">
+                                                <p class="pl-5 font-bold font-mono text-white ">Wordpress 75%</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box">
+                                        <div class="progress-bar w-full h-14">
+                                            <div class="progress-bar-floor after:w-[80%]">
+                                                <p class="pl-5 font-bold font-mono text-white ">Tailwind 80%</p>
+                                            </div>
+                                        </div>
+                                        <div class="progress-bar w-full h-14">
+                                            <div class="progress-bar-floor after:w-[60%]">
+                                                <p class="pl-5 font-bold font-mono text-white ">JQuery 60%</p>
+                                            </div>
+                                        </div>
+                                        <div class="progress-bar w-full h-14">
+                                            <div class="progress-bar-floor after:w-[75%]">
+                                                <p class="pl-5 font-bold font-mono text-white ">SCSS 75%</p>
+                                            </div>
+                                        </div>
+                                        <div class="progress-bar w-full h-14">
+                                            <div class="progress-bar-floor after:w-[70%]">
+                                                <p class="pl-5 font-bold font-mono text-white ">Bootstrap 70%</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            <div class="experience h-96 overflow-scroll scrollbar-hide dark:text-white">
+                                <h1 class="m-6 font-bold underline text-[#008b8b]">Experience</h1>
+                                <div class="boxes grid md:grid-cols-2 gap-9 px-12">
+                                    <div class="ex-box">
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Institute of Information Technology</h2>
+                                            <span class="font-mono">As a Web Master.(2019-2020)</span>
+                                        </div>
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Online Platform.(Fivver, Upworks).</h2>
+                                            <span class="font-mono">As a Freelancer.(2021-present)</span>
+                                        </div>
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Online Platform.(Fivver, Upworks).</h2>
+                                            <span class="font-mono">As a Freelancer.(2021-present)</span>
+                                        </div>
+                                    </div>
+                                    <div class="ex-box">
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Institute of Information Technology</h2>
+                                            <span class="font-mono">As a Web Master.(2019-2020)</span>
+                                        </div>
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Online Platform.(Fivver, Upworks).</h2>
+                                            <span class="font-mono">As a Freelancer.(2021-present)</span>
+                                        </div>
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Online Platform.(Fivver, Upworks).</h2>
+                                            <span class="font-mono">As a Freelancer.(2021-present)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="education h-96 overflow-scroll scrollbar-hide">
+                                <div class="boxes grid grid-cols-1 md:grid-cols-2 gap-9 px-12">
+                                    <div class="box">
+                                        <h1 class="m-6 font-bold underline text-[#008b8b]">Education</h1>
+                                    <div class="ex-box dark:text-white">
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Institute of Information Technology</h2>
+                                            <span class="font-mono">As a Web Master.(2019-2020)</span>
+                                        </div>
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Online Platform.(Fivver, Upworks).</h2>
+                                            <span class="font-mono">As a Freelancer.(2021-present)</span>
+                                        </div>
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Online Platform.(Fivver, Upworks).</h2>
+                                            <span class="font-mono">As a Freelancer.(2021-present)</span>
+                                        </div>
+                                    </div>
+                                    </div>
+                                    <div class="box">
+                                        <h1 class="m-6 font-bold underline text-[#008b8b]">Courses</h1>
+                                    <div class="ex-box dark:text-white">
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Institute of Information Technology</h2>
+                                            <span class="font-mono">As a Web Master.(2019-2020)</span>
+                                        </div>
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Online Platform.(Fivver, Upworks).</h2>
+                                            <span class="font-mono">As a Freelancer.(2021-present)</span>
+                                        </div>
+                                        <div class="experience-card">
+                                            <h2 class="font-mono font-bold text-sm">Digital Online Platform.(Fivver, Upworks).</h2>
+                                            <span class="font-mono">As a Freelancer.(2021-present)</span>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Works Section Start -->
+    <section id="work" class="w-full h-auto pt-20  bg-orange-200  dark:bg-gray-700">
+        <div class="custom-container">
+            <div class="title relative">
+                <h1 class="font-bold text-5xl md:text-8xl mb-10 text-center font-sans text-orange-300 dark:text-gray-800 dark:opacity-50 opacity-50">Portfolio</h1>
+                <h1 class="font-bold text-xl md:text-3xl mb-10 absolute top-1/2 left-1/2 dark:text-gray-200 -translate-x-2/4">My Works</h1>
+            </div>
+            <div class="work-contant">
+                <div class="buttons w-full flex flex-wrap gap-5 justify-center">
+                    <button class="filter-btn active-filter-btn" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                    <button class="filter-btn" data-filter="dev">Development</button>
+                    <button class="filter-btn" data-filter="wordpress">Wordpress</button>
+                    <button class="filter-btn" data-filter="blogspot">Blogspot</button>
+                </div>
+                <div class="filter-items grid grid-cols-1 xd:grid-cols-2 lg:grid-cols-3 gap-10 mt-20">
+                    
+                    <div class="filter" data-item="design">
+                    <div class="filter-item h-[450px] bg-orange-300 dark:bg-gray-800 rounded-xl flex  text-center flex-col w-full overflow-hidden shadow-md shadow-black" >
+                        <div class="img h-[40%]">
+                            <img src="./images/project1.png" alt="" class="w-full h-full">
+                        </div>
+                        <div class="project-details pt-10">
+                            <h1 class="text-lg font-bold text-black dark:text-white">Devid Bachum</h1>
+                            <p class="m-5 text-sm text-center leading-7 tracking-wide font-semibold dark:text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam reprehenderit quod architecto.</p>
+                            <button class="text-white hover:text-[#008b8b] py-2 px-7 text-sm font-bold bg-[#008b8b] rounded-md cursor-pointer border-2 border-[#008b8b] hover:bg-transparent transition-all ease-in-out duration-100">View Project</button>
+                        </div>
+                    </div></div>
+                    <div class="filter" data-item="wordpress">
+                    <div class="filter-item h-[450px] bg-orange-300 dark:bg-gray-800 rounded-xl flex  text-center flex-col w-full overflow-hidden shadow-md shadow-black" >
+                        <div class="img h-[40%]">
+                            <img src="./images/project2.png" alt="" class="w-full h-full">
+                        </div>
+                        <div class="project-details pt-10">
+                            <h1 class="text-lg font-bold text-black dark:text-white">Devid Bachum</h1>
+                            <p class="m-5 text-sm text-center leading-7 tracking-wide font-semibold dark:text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam reprehenderit quod architecto.</p>
+                            <button class="text-white hover:text-[#008b8b] py-2 px-7 text-sm font-bold bg-[#008b8b] rounded-md cursor-pointer border-2 border-[#008b8b] hover:bg-transparent transition-all ease-in-out duration-100">View Project</button>
+                        </div>
+                    </div></div>
+                    <div class="filter" data-item="dev">
+                    <div class="filter-item h-[450px] bg-orange-300 dark:bg-gray-800 rounded-xl flex  text-center flex-col w-full overflow-hidden shadow-md shadow-black" >
+                        <div class="img h-[40%]">
+                            <img src="./images/project3.png" alt="" class="w-full h-full">
+                        </div>
+                        <div class="project-details pt-10">
+                            <h1 class="text-lg font-bold text-black dark:text-white">Devid Bachum</h1>
+                            <p class="m-5 text-sm text-center leading-7 tracking-wide font-semibold dark:text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam reprehenderit quod architecto.</p>
+                            <button class="text-white hover:text-[#008b8b] py-2 px-7 text-sm font-bold bg-[#008b8b] rounded-md cursor-pointer border-2 border-[#008b8b] hover:bg-transparent transition-all ease-in-out duration-100">View Project</button>
+                        </div>
+                    </div></div>
+                    <div class="filter" data-item="wordpress">
+                    <div class="filter-item h-[450px] bg-orange-300 dark:bg-gray-800 rounded-xl flex  text-center flex-col w-full overflow-hidden shadow-md shadow-black" >
+                        <div class="img h-[40%]">
+                            <img src="./images/project4.png" alt="" class="w-full h-full">
+                        </div>
+                        <div class="project-details pt-10">
+                            <h1 class="text-lg font-bold text-black dark:text-white">Devid Bachum</h1>
+                            <p class="m-5 text-sm text-center leading-7 tracking-wide font-semibold dark:text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam reprehenderit quod architecto.</p>
+                            <button class="text-white hover:text-[#008b8b] py-2 px-7 text-sm font-bold bg-[#008b8b] rounded-md cursor-pointer border-2 border-[#008b8b] hover:bg-transparent transition-all ease-in-out duration-100">View Project</button>
+                        </div>
+                    </div></div>
+                    <div class="filter" data-item="blogspot">
+                    <div class="filter-item h-[450px] bg-orange-300 dark:bg-gray-800 rounded-xl flex  text-center flex-col w-full overflow-hidden shadow-md shadow-black" >
+                        <div class="img h-[40%]">
+                            <img src="./images/project5.png" alt="" class="w-full h-full">
+                        </div>
+                        <div class="project-details pt-10">
+                            <h1 class="text-lg font-bold text-black dark:text-white">Devid Bachum</h1>
+                            <p class="m-5 text-sm text-center leading-7 tracking-wide font-semibold dark:text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam reprehenderit quod architecto.</p>
+                            <button class="text-white hover:text-[#008b8b] py-2 px-7 text-sm font-bold bg-[#008b8b] rounded-md cursor-pointer border-2 border-[#008b8b] hover:bg-transparent transition-all ease-in-out duration-100">View Project</button>
+                        </div>
+                    </div></div>
+                    <div class="filter" data-item="design">
+                    <div class="filter-item h-[450px] bg-orange-300 dark:bg-gray-800 rounded-xl flex  text-center flex-col w-full overflow-hidden shadow-md shadow-black" >
+                        <div class="img h-[40%]">
+                            <img src="./images/project6.png" alt="" class="w-full h-full">
+                        </div>
+                        <div class="project-details pt-10">
+                            <h1 class="text-lg font-bold text-black dark:text-white">Devid Bachum</h1>
+                            <p class="m-5 text-sm text-center leading-7 tracking-wide font-semibold dark:text-white">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam reprehenderit quod architecto.</p>
+                            <button class="text-white hover:text-[#008b8b] py-2 px-7 text-sm font-bold bg-[#008b8b] rounded-md cursor-pointer border-2 border-[#008b8b] hover:bg-transparent transition-all ease-in-out duration-100">View Project</button>
+                        </div>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonial Section Start -->
+    <section id="testimonial" class="w-full h-auto pt-20  bg-orange-200  dark:bg-gray-700">
+        <div class="custom-container">
+            <div class="title relative">
+                <h1 class="font-bold text-5xl md:text-8xl mb-10 text-center font-sans text-orange-300 dark:text-gray-800 dark:opacity-50 opacity-50">Testimonial</h1>
+                <h1 class="font-bold text-xl md:text-3xl mb-10 absolute top-1/2 left-1/2 dark:text-gray-200 -translate-x-2/4">My Clients</h1>
+            </div>
+            <div class="client-contant">
+                <div class="uk-position-relative uk-visible-toggle uk-light" tabindex="-1" uk-slider>
+                    <ul class="uk-slider-items uk-child-width-1-2 uk-child-width-1-3@m uk-grid"> 
+                        <li class="ul-slider-item">
+                            <div class="uk-panel">
+                                <div class="flex-shrink-0 h-[400px]  bg-orange-300 dark:bg-[#008b8b] rounded-xl text-center overflow-hidden">
+                                    <div>
+                                        <img src="./images/avatar-1.png" alt="" class="h-[180px] mx-auto block">
+                                    </div>
+                                    <div class="w-full bg-gray-800 h-[55%] rounded-t-3xl">
+                                        <h3 class="text-[22px] font-bold text-[#008b8b] pt-5">Shariyar Hasan</h3>
+                                        <div class="text-orange-400">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <p class="text-[16px] font-light p-5 text-white">Passionate about development and design, I carry out projects at the request of users.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="ul-slider-item">
+                            <div class="uk-panel">
+                                <div class="flex-shrink-0 h-[400px] bg-orange-300 dark:bg-[#008b8b] rounded-xl text-center overflow-hidden">
+                                    <div>
+                                        <img src="./images/avatar-2.png" alt="" class="h-[180px] mx-auto block">
+                                    </div>
+                                    <div class="w-full bg-gray-800 h-[55%] rounded-t-3xl">
+                                        <h3 class="text-[22px] font-bold text-[#008b8b] pt-5">Shariyar Hasan</h3>
+                                        <div class="text-orange-400">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star-half-stroke"></i>
+                                        </div>
+                                        <p class="text-[16px] font-light p-5 text-white">Passionate about development and design, I carry out projects at the request of users.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="ul-slider-item">
+                            <div class="uk-panel">
+                                <div class="flex-shrink-0 h-[400px] bg-orange-300 dark:bg-[#008b8b] rounded-xl text-center overflow-hidden">
+                                    <div>
+                                        <img src="./images/avatar-3.png" alt="" class="h-[180px] mx-auto block">
+                                    </div>
+                                    <div class="w-full bg-gray-800 h-[55%] rounded-t-3xl">
+                                        <h3 class="text-[22px] font-bold text-[#008b8b] pt-5">Shariyar Hasan</h3>
+                                        <div class="text-orange-400">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-regular fa-star"></i>
+                                        </div>
+                                        <p class="text-[16px] font-light p-5 text-white">Passionate about development and design, I carry out projects at the request of users.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="ul-slider-item">
+                            <div class="uk-panel">
+                                <div class="flex-shrink-0 h-[400px] bg-orange-300 dark:bg-[#008b8b] rounded-xl text-center overflow-hidden">
+                                    <div>
+                                        <img src="./images/avatar-2.png" alt="" class="h-[180px] mx-auto block">
+                                    </div>
+                                    <div class="w-full bg-gray-800 h-[55%] rounded-t-3xl">
+                                        <h3 class="text-[22px] font-bold text-[#008b8b] pt-5">Shariyar Hasan</h3>
+                                        <div class="text-orange-400">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <p class="text-[16px] font-light p-5 text-white">Passionate about development and design, I carry out projects at the request of users.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                
+                    <a class="uk-position-center-left uk-position-small uk-hidden-hover" href uk-slidenav-previous uk-slider-item="previous"></a>
+                    <a class="uk-position-center-right uk-position-small uk-hidden-hover" href uk-slidenav-next uk-slider-item="next"></a>
+                
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- contact section Start -->
+    <section id="contact" class="w-full h-fit pt-24 md:pt-20 md:h-screen flex  bg-orange-200 dark:bg-gray-700">
+        <div class="custom-container">
+            <div class="title relative">
+                <h1 class="font-bold text-5xl md:text-8xl mb-10 text-center font-sans text-orange-300 dark:text-gray-800 dark:opacity-50 opacity-50">Contact</h1>
+                <h1 class="font-bold text-xl md:text-3xl mb-10 absolute top-1/2 left-1/2 dark:text-gray-200 -translate-x-2/4">Contact Me</h1>
+            </div>
+            <div class="contact-contant grid md:grid-cols-2 gap-9">
+                <div class="contact-details">
+                    <h3 class="mb-5 text-sm md:text-xl xl:text-2xl text-justify leading-7 tracking-wider font-semibold md:font-thin dark:text-white">Maintaining our connection is crucial to me, so I'm always here to respond to any question that piques your interest. Go ahead, shoot!</h3>
+                    <div class="fotter-icons">
+                        <div class="area flex mb-2 gap-4">
+                            <i class="fa-solid fa-location-dot text-[14px] h-8 w-8 flex items-center justify-center bg-orange-300 dark:bg-gray-800 dark:text-white rounded-full"></i>
+                            <span class="dark:text-white">Birabo, Rupgonj, Narayangonj.</span>
+                        </div>
+                        <div class="phone flex mb-2 gap-4">
+                            <i class="fa-solid fa-phone text-[14px] h-8 w-8 flex items-center justify-center bg-orange-300 dark:bg-gray-800 dark:text-white rounded-full"></i>
+                            <span class="dark:text-white">ilrsabbir@gmail.com</span>
+                        </div>
+                        <div class="mail flex mb-2 gap-4">
+                            <i class="fa-solid fa-envelope text-[14px] h-8 w-8 flex items-center justify-center bg-orange-300 dark:bg-gray-800 dark:text-white rounded-full"></i>
+                            <span class="dark:text-white">+880 130 31-42498</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form my-5 md:my-0">
+                    <form action="">
+                        <input type="text" name="" id="" placeholder="Your Name" class="w-full py-2 pl-2 rounded-md outline-none border-[#008b8b] bg-transparent border my-2">
+                        <input type="email" name="" id="" placeholder="Your Email" class="w-full py-2 pl-2 rounded-md outline-none border-[#008b8b] bg-transparent border my-2">
+                        <textarea name="" id="" placeholder="Typing your massage here..." class="w-full py-2 pl-2 rounded-md outline-none border-[#008b8b] bg-transparent border my-2 h-40"></textarea>
+                        <button class="bg-[#008b8b] py-2 px-6 rounded-md text-white font-thin" type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="w-full bg-orange-300 dark:bg-gray-800 py-6">
+        <div class="custom-container flex justify-between">
+            <h1 class="text-xl md:text-2xl font-bold text-[#008b8b]">Sabbir.</h1>
+            <span class="dark:text-white">@Sabbir2024.</span>
+        </div>
+    </footer>
+
+    <div class="bottomToTopBtn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/autotyping.js"></script>
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="./js/uikit.min.js"></script>
+    <script src="./js/uikit-icons.min.js"></script>
+</body>
+</html>

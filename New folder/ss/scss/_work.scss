@@ -1,0 +1,83 @@
+@import "__color.scss";
+#work{
+    height: 100vh;
+    width: 100%;
+    .title{
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        h2{
+            font-size: $title-text;
+            font-family: $ffp;
+            font-weight: 700;
+            span{
+                color: $color2;
+            }
+        }
+    }
+    .work{
+        height: calc(100vh - 200px);
+        box-sizing: border-box;
+    }
+    .box{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        .line,
+        .line2{
+            position: relative;
+        }
+        .line::before{
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 600px;
+            height: 2px;
+            background: $bg2;
+            z-index: -1;
+        }
+        .line2::before{
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: 0;
+            width: 600px;
+            height: 2px;
+            background: $bg2;
+            z-index: -1;
+        }
+        .serial{
+            height: 50px;
+            width: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: $bg2;
+            margin-bottom: 30px;
+            h2{
+                color: $color1;
+                font-size: $h2;
+                font-weight: 600;
+                font-family: $ffp;
+                padding-top: 10px;
+            }
+        }
+        h3{
+            color: black;
+            font-size: $h3;
+            font-weight: 500;
+            font-family: $ffp;
+            padding-bottom: 10px;
+        }
+        p{
+            font-size: $p;
+            font-family: $ffp;
+            font-weight: 300;
+        }
+    }
+}
